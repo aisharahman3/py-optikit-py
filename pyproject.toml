@@ -1,0 +1,15 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+authors = [{name = "Julia Sandberg"}]
+name = "optikit"
+version = "0.5.3"
+description = "Geometric optics including ABCD ray-transfer-matrix system propagation."
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "ISC"}
+
+[tool.hatch.build.targets.wheel]
+packages = ["optikit"]
