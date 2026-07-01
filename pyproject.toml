@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 authors = [{name = "Julia Sandberg"}]
-name = "optikit"
+name = "optikit-py"
 version = "0.5.3"
 description = "Geometric optics including ABCD ray-transfer-matrix system propagation."
 readme = "README.md"
